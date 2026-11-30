@@ -1,20 +1,21 @@
 {
-  "name": "pigeon-bridge",
+  "name": "pigeon-direct-link",
   "version": "0.1.0",
   "private": true,
-  "description": "Bridge between the Pigeon Garmin watch app and Telegram (via TDLib). Unofficial; uses the Telegram API.",
-  "main": "src/server.js",
+  "description": "Static phone page for Pigeon direct mode: creates the Telegram auth key in the browser and hands it to the watch, encrypted to the watch's key.",
   "license": "MIT",
+  "type": "module",
   "scripts": {
-    "start": "node src/server.js",
-    "demo": "DEMO=1 node src/server.js",
-    "test": "node --test test/*.test.js"
-  },
-  "engines": {
-    "node": ">=20"
+    "build": "node build.mjs",
+    "gen": "node ../tools/gen-schema.mjs && node ../tools/gen-selftest.mjs",
+    "test": "node --test ../tools/test/*.test.mjs",
+    "calibrate": "node ../tools/calibrate.mjs"
   },
   "dependencies": {
-    "prebuilt-tdlib": "^0.1008065.0",
-    "tdl": "^8.1.0"
+    "qrcode-generator": "1.4.4",
+    "telegram": "2.26.22"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
   }
 }
