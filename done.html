@@ -16,10 +16,16 @@
     <p>Your watch should now say <b>Linked</b>. You can close this page.</p>
     <details id="manual">
       <summary>The watch didn’t get it?</summary>
-      <p class="note">Copy this link code and paste it into Pigeon Lab’s settings in the Garmin Connect app (<b>Link code</b>), then choose <b>Use pasted code</b> on the watch. It only works on the watch that started linking.</p>
+      <p class="note">Copy this link code and paste it into the app’s settings in the Garmin Connect app (<b>Link code</b>), then choose <b>Use pasted code</b> on the watch. It only works on the watch that started linking.</p>
       <textarea id="code" rows="7" readonly></textarea>
       <button id="copy">Copy link code</button>
       <p id="copied" class="note" hidden>Copied.</p>
+      <div id="media" hidden>
+        <p class="note">Then do the same with this second code (<b>Media code</b>): it holds the keys for Telegram’s other servers, where some voice messages are kept.</p>
+        <textarea id="mcode" rows="7" readonly></textarea>
+        <button id="mcopy">Copy media code</button>
+        <p id="mcopied" class="note" hidden>Copied.</p>
+      </div>
     </details>
   </section>
 </main>
