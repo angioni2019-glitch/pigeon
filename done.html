@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Pigeon is linked</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="done">
+<main>
+  <header class="brand">
+    <img class="mark" src="logo.svg" alt="" width="60" height="60">
+    <div><h1>Pigeon</h1><p class="sub">Signed in</p></div>
+  </header>
+  <ol class="steps" aria-label="Linking">
+    <li data-for="signin">Sign in</li>
+    <li data-for="confirm">Confirm</li>
+    <li data-for="watch">Your watch</li>
+  </ol>
+  <section class="center">
+    <div class="linked" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <p class="big">Linked</p>
+    <p>Your watch should now say <b>Linked</b> and show your chats. You can close this page.</p>
+    <details id="manual">
+      <summary>The watch didn’t get it?</summary>
+      <p class="note">Copy this link code and paste it into the app’s settings in the Garmin Connect app (<b>Link code</b>), then press <b>START</b> on the watch. It only works on the watch that started linking.</p>
+      <textarea id="code" rows="6" readonly></textarea>
+      <button id="copy">Copy link code</button>
+      <p id="copied" class="note" hidden>Copied.</p>
+      <div id="media" hidden>
+        <p class="note">Then do the same with this second code (<b>Media code</b>): it holds the keys for Telegram’s other servers, where some voice messages are kept.</p>
+        <textarea id="mcode" rows="6" readonly></textarea>
+        <button id="mcopy" class="secondary">Copy media code</button>
+        <p id="mcopied" class="note" hidden>Copied.</p>
+      </div>
+    </details>
+  </section>
+</main>
+<script src="done.js"></script>
+</body>
+</html>

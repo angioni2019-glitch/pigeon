@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Pigeon app mark: a pigeon on the app's blue (original artwork). -->
+  <circle cx="50" cy="50" r="48" fill="#3AA8F0"/>
+  <g transform="translate(50 50) scale(1.1) translate(-47.4 -47.6)">
+    <path stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" fill="none" d="M51 66.6 L50.2 74.4 M58.6 65.8 L59.2 73.6"/>
+    <path fill="#FFFFFF" d="M80.8 32.8 L73.8 29.8 C72.6 22.6 64.6 19.8 59.6 24.4 C55.8 28 56.2 33.6 53.8 37.8 C50.4 43.4 42 46 33.4 50.2 C26 53.8 19 55.8 11.8 57.8 C11.2 60 11.6 62.2 12.6 64 C20.2 64.6 26.8 64.6 33 65 C42 68.4 55 70.2 65 66.4 C74.6 62.6 79 54 78 46.6 C77.4 42 75.6 38.6 73.6 35.6 Z"/>
+    <path fill="#CBE8FC" d="M55.4 43.6 C63.6 45.4 67.2 51.4 64.6 57.4 C55.6 61.6 41.8 61.8 26.2 59 C35.4 52.6 45 46.4 55.4 43.6 Z"/>
+    <path stroke="#3AA8F0" stroke-width="2.6" stroke-linecap="round" fill="none" d="M44.6 52.6 L41.2 58.4 M51.6 51 L48.6 58.6"/>
+    <circle cx="66.4" cy="27.4" r="2.2" fill="#3AA8F0"/>
+  </g>
+</svg>
